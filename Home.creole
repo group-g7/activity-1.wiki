@@ -1,7 +1,7 @@
-|Sl.No||Name||Branch||Address|
-| 1||Sharat Kurle||Civil||Belgaum|
-| 2||Rashmi Jamadar||Civil||Belgaum|
-| 3||Shlok Ghorpade||Mechanical||Belgaum|
+|Sl.No||Name||Branch||Address||Hobbies|
+| 1||Sharat Kurle||Civil||Belgaum||Photography|
+| 2||Rashmi Jamadar||Civil||Belgaum||Singing|
+| 3||Shlok Ghorpade||Mechanical||Belgaum||Playing cricket|
 
 |Photos| 
  
