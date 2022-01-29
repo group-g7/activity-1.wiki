@@ -1,12 +1,5 @@
-|Sl.no|Name|Branch|Hobby|Address|
-|1|Rashmi.B.Jamadar|Civil|sketching|Gulbarga|
-|2|Sharath Kurle|Civil|gaming|Bijapur|
-|3|Shlok Gorpade|Mechanical|Photography|Belgaum|
+|Sl.no|Name|Branch|Hobby|Address|Photos|
+|1|Rashmi.B.Jamadar|Civil|sketching|Gulbarga|{{https://raw.githubusercontent.com/group-g7/activity-1/main/1641983964850%20(1).webp|https://raw.githubusercontent.com/group-g7/activity-1/main/1641983964850%20(1).webp}}
+|2|Sharath Kurle|Civil|gaming|Bijapur|{{https://raw.githubusercontent.com/group-g7/activity-1/37884e6dd862608572512d8f7f7e8688e5c6ed08/1641889007279.jpg|https://raw.githubusercontent.com/group-g7/activity-1/37884e6dd862608572512d8f7f7e8688e5c6ed08/1641889007279.jpg}}
+|3|Shlok Gorpade|Mechanical|Photography|Belgaum|{{https://raw.githubusercontent.com/group-g7/activity-1/e12760d2e31b8d90819235bf5f335eb594b01da5/IMG_20211130_134721_937.jpg|https://raw.githubusercontent.com/group-g7/activity-1/e12760d2e31b8d90819235bf5f335eb594b01da5/IMG_20211130_134721_937.jpg}}
 |4|MohammedIfra|Chemical|Studying|Belgaum|
-
- **|Photos|**
-1.{{https://raw.githubusercontent.com/group-g7/activity-1/main/1641983964850%20(1).webp|https://raw.githubusercontent.com/group-g7/activity-1/main/1641983964850%20(1).webp}}
-
-2.{{https://raw.githubusercontent.com/group-g7/activity-1/37884e6dd862608572512d8f7f7e8688e5c6ed08/1641889007279.jpg|https://raw.githubusercontent.com/group-g7/activity-1/37884e6dd862608572512d8f7f7e8688e5c6ed08/1641889007279.jpg}}
-
-3.{{https://raw.githubusercontent.com/group-g7/activity-1/e12760d2e31b8d90819235bf5f335eb594b01da5/IMG_20211130_134721_937.jpg|https://raw.githubusercontent.com/group-g7/activity-1/e12760d2e31b8d90819235bf5f335eb594b01da5/IMG_20211130_134721_937.jpg}}
